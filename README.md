@@ -4,7 +4,7 @@
 <p align="center">
   <a href="mailto:varindersinghofficial338@gmail.com"><img src="https://img.shields.io/badge/Email-varindersinghofficial338%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://www.linkedin.com/in/varinderssingh/"><img src="https://img.shields.io/badge/LinkedIn-Varinder%20Singh-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://my-potfolio-usee.onrender.com/"><img src="https://img.shields.io/badge/Portfolio-Case%20studies%20%26%20resume-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://portfoliovarindersingh.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-View%20my%20work-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
   <img src="https://img.shields.io/badge/Mohali%2C%20Punjab-India-2EA44F?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
   <img src="https://img.shields.io/badge/Open%20to-Full--Stack%20roles-FF6F00?style=for-the-badge" alt="Open to work"/>
 </p>
@@ -76,7 +76,7 @@ An online ordering platform that **replaced phone and WhatsApp ordering** for a 
 - 📋 **[Internship Management System](https://github.com/VarinderSingh68/Internship_management_system)**: register users and add, edit and track internships (PHP · MySQL)
 - 🔐 **[Sign-up Flow](https://github.com/VarinderSingh68/sign-up)**: sign-up, login and account-settings screens with form validation (React)
 - 🎮 **[Tic-Tac-Toe](https://github.com/VarinderSingh68/tic_tac_toe_game)**: browser game in vanilla JavaScript ([play it](https://varindersingh68.github.io/tic_tac_toe_game/))
-- 🖥️ **[Portfolio site](https://github.com/VarinderSingh68/My_Potfolio)**: case studies and resume, hand-written HTML, CSS and JavaScript ([visit it](https://my-potfolio-usee.onrender.com/))
+- 🖥️ **[Portfolio site](https://portfoliovarindersingh.netlify.app/)**: case studies and resume, hand-written HTML, CSS and JavaScript ([source code](https://github.com/VarinderSingh68/My_Potfolio))
 
 ---
 
